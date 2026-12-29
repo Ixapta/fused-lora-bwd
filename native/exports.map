@@ -1,0 +1,9 @@
+{
+  global:
+    ixapta_lbd_abi_version;
+    ixapta_lbd_query_layout;
+    ixapta_lbd_forward;
+    ixapta_lbd_backward;
+  local:
+    *;
+};

@@ -1,0 +1,23 @@
+[project]
+name = "fused-lora-bwd"
+version = "0.1.0"
+description = "Exact recomputation-free quantized-base and low-rank-checkpoint LoRA backward engine for video and image diffusion transformers"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta Systems" }]
+dependencies = [
+    "numpy>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/fused-lora-bwd"
+Repository = "https://github.com/Ixapta/fused-lora-bwd"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
